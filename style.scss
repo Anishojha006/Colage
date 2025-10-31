@@ -1,0 +1,57 @@
+@mixin figure(){
+margin: 5px;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: "figure-1 figure-2 figure-2 figure-2"
+                        "figure-1 figure-2 figure-2 figure-2"
+                         "figure-1 figure-3 figure-4 figure-5";
+   
+                        
+.figure-1{
+ grid-area:figure-1;
+ background-color: blue;
+ background:url(https://plus.unsplash.com/premium_photo-1704737966313-746586e51913?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWFzaHJvb218ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600);
+ @include figure();
+} 
+.figure-2{
+grid-area: figure-2;
+background-color: red;
+background: url(https://media.istockphoto.com/id/2159869546/photo/monitoring-the-herd.jpg?s=2048x2048&w=is&k=20&c=UNSdchbjIrZWHmO6c1gZ6T576UtrXbopIMpfBSUk9J4=);
+@include figure();
+}                      
+.figure-3{
+grid-area: figure-3;
+background-color: green;
+background: url( https://plus.unsplash.com/premium_photo-1697729849467-2867a8730ffe?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGltYWxheWElMjBpbWFnZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600);
+@include figure();
+}
+.figure-4{
+grid-area: figure-4;
+background-color: yellow;
+background: url(https://plus.unsplash.com/premium_photo-1751506799620-50bb3ea71cf9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGVjbyUyMGdhcmRlbiUyMGx1Y2tub3d8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600);
+@include figure();
+}
+.figure-5{
+grid-area: figure-5;
+background-color: salmon;
+background: url(https://plus.unsplash.com/premium_photo-1669047670502-48486fe959f8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGVyc29uJTIwcmlkaW5nJTIwYSUyMGhvcnNlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600);
+@include figure();
+}
+}
